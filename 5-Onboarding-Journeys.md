@@ -24,7 +24,7 @@ SAGE serves three primary audiences. Choose the path below that fits your backgr
 4. Connecting to a Substrate node & dispatching transitions  
 5. Debugging on-chain state via Unity Console  
 
-> **Start here:** [Game Dev Journey](Game-Dev-Journey)
+> **Start here:** [Game Dev Journey](5.1-Game-Dev-Journey)
 
 ---
 
