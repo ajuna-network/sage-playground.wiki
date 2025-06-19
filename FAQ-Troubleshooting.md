@@ -4,6 +4,24 @@ This section answers common questions about SAGE, including funding, development
 
 ---
 
+## Troubleshooting
+
+### **Q: I see “Schema not found” when executing a transition.**  
+**A:** Ensure you have called `registerSchema` (or submitted `create_schema`) with your current asset DSL spec. The on-chain schema must match the client codegen version.
+
+### **Q: Transitions revert with `PreConditionFailed` errors.**  
+**A:** Check your pre-conditions:
+- Confirm the caller owns all input assets.  
+- Verify asset types match the transition inputs.  
+- Use the `compare` predicate properly (e.g., `compare(Input0.health, ">=", 10)`).
+
+### **Q: Unit tests in Unity fail with missing DLL references.**  
+**A:** Make sure all generated DLLs (`Ajuna.SAGE.Core.dll`, `Ajuna.Core.Generic.dll`, `SageUnityLib.dll`) reside in `Assets/Plugins/`. Rebuild your .NET class library with `CopyLocalLockFileAssemblies` enabled.
+
+### **Q: TypeScript client can’t parse an event.**  
+**A:** Run `sage codegen --lang ts` after any DSL change. Ensure your `@ajuna/sage-sdk` version matches the on-chain spec.
+
+---
 ## Funding & Grant Questions
 
 ### **Q: Why was funding needed for SAGE?**
@@ -30,26 +48,12 @@ This section answers common questions about SAGE, including funding, development
 - A Unity prototyping engine enabling rapid iteration on gameplay without blockchain prerequisites.  
 - Integration with Polkadot SDKs for Unity (mobile) and web (via Polkadot.js and PAPI).  
 
----
-
-## Troubleshooting
-
-### **Q: I see “Schema not found” when executing a transition.**  
-**A:** Ensure you have called `registerSchema` (or submitted `create_schema`) with your current asset DSL spec. The on-chain schema must match the client codegen version.
-
-### **Q: Transitions revert with `PreConditionFailed` errors.**  
-**A:** Check your pre-conditions:
-- Confirm the caller owns all input assets.  
-- Verify asset types match the transition inputs.  
-- Use the `compare` predicate properly (e.g., `compare(Input0.health, ">=", 10)`).
-
-### **Q: Unit tests in Unity fail with missing DLL references.**  
-**A:** Make sure all generated DLLs (`Ajuna.SAGE.Core.dll`, `Ajuna.Core.Generic.dll`, `SageUnityLib.dll`) reside in `Assets/Plugins/`. Rebuild your .NET class library with `CopyLocalLockFileAssemblies` enabled.
-
-### **Q: TypeScript client can’t parse an event.**  
-**A:** Run `sage codegen --lang ts` after any DSL change. Ensure your `@ajuna/sage-sdk` version matches the on-chain spec.
+### **Q: How was SAGE actually funded?**
+**A:** Ajuna Network front-loaded the vast majority of SAGE’s development budget, covering core engine design, SDK creation, tooling and initial security audits. After this initial investment, only a small on-chain allocation succeeded: Polkadot Treasury Referendum #1543 (~ 80 000 USDT) was approved in May 2025 to fund final documentation, additional security reviews, and developer-UX improvements. The earlier Referendum #1509 did not pass, and no Web3 Foundation grant was awarded due to eligibility criteria.
 
 ---
+
+
 
 _For more detailed troubleshooting, consult the Discord community or submit an issue on the GitHub repo._
 
