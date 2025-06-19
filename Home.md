@@ -19,5 +19,5 @@ In short: SAGE turns custom game mechanics into a reusable, auditable state mach
 - [Transition & Rule Language](4-Transition-Rule-Language)  
 - [Onboarding Journeys](5-Onboarding-Journeys)
 - [API Reference](7-API-Reference)  
-- [FAQ & Troubleshooting](9 FAQ-Troubleshooting)
+- [FAQ & Troubleshooting](9-FAQ-Troubleshooting)
  
