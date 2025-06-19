@@ -18,6 +18,6 @@ In short: SAGE turns custom game mechanics into a reusable, auditable state mach
 - [Asset Specification DSL](3-Asset-Specification-DSL)  
 - [Transition & Rule Language](4-Transition-Rule-Language)  
 - [Onboarding Journeys](5-Onboarding-Journeys)
-- [API Reference](API-Reference)  
-- [FAQ & Troubleshooting](FAQ-Troubleshooting)
+- [API Reference](7-API-Reference)  
+- [FAQ & Troubleshooting](9 FAQ-Troubleshooting)
  
