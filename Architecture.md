@@ -2,7 +2,7 @@
 
 SAGE is built to let game developers focus on gameplay, not Rust or Substrate internals. Below is the high-level design showing how your game code plugs into the on-chain framework:
 
-![Sage Architecture WIP](https://raw.githubusercontent.com/ajuna-network/sage-playground/refs/heads/tutorial/tutorial/docs/sage-architecture-wip.svg)
+![Sage Architecture WIP](https://raw.githubusercontent.com/ajuna-network/ajuna-pallets/refs/heads/develop/docs/sage-architecture-wip.svg)
 
 ## Core Runtime Pallet (`pallet-sage`)
 
