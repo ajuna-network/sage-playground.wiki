@@ -10,7 +10,7 @@ The SAGE framework and its core tooling were primarily financed upfront by Ajuna
 - **Polkadot Treasury Referendum #1509** (Medium Spender) [#1509](https://polkadot.polkassembly.io/referenda/1509)
   - Proposed to allocate 80'000 USDT for core development and tooling.
   - **Did not pass**; it failed to reach the required approval threshold.
-- **Polkadot Treasury Referendum #1543** (Medium Spender) [#1509](https://polkadot.polkassembly.io/referenda/1543)
+- **Polkadot Treasury Referendum #1543** (Medium Spender) [#1543](https://polkadot.polkassembly.io/referenda/1543)
   - Approved in May 2025, allocating ≈ 80'000 USDT focused on documentation, security audits, and improved developer UX.
 
 ---
