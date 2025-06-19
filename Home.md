@@ -13,8 +13,8 @@ In short: SAGE turns custom game mechanics into a reusable, auditable state mach
 
 ## Quick Links
 
-- [Problem Statement & Motivation](Problem-Statement-and-Motivation)  
-- [Architecture](Architecture)  
+- [Problem Statement & Motivation](1-Problem-Statement-and-Motivation)  
+- [Architecture](2-Architecture)  
 - [Asset Specification DSL](Asset-Specification-DSL)  
 - [Transition & Rule Language](Transition-Rule-Language)  
 - [Tutorial Walkthrough](Tutorial-Walkthrough)  
