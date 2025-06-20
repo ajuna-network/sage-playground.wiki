@@ -4,7 +4,7 @@ SAGE serves three primary audiences. Choose the path below that fits your backgr
 
 | Journey                    | Audience                     | Languages & Tools           | Start Here                                         |
 | -------------------------- | ---------------------------- | --------------------------- | -------------------------------------------------- |
-| **Game Developer**         | Unity/C# authors             | C#, Unity                   | [Game Dev Journey](Game-Dev-Journey)               |
+| **Game Developer**         | Unity/C# authors             | C#, Unity                   | [Game Dev Journey](5.1-Game-Dev-Journey)               |
 | **Blockchain Developer**   | Rust/Substrate pallet authors| Rust, Substrate             | [Blockchain Dev Journey](Blockchain-Dev-Journey)   |
 | **Research & Analytics**   | Academics & analysts         | JSON, TypeScript, Python    | [Research & Analytics](Research-Analytics-Journey) |
 
